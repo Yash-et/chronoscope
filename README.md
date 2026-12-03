@@ -53,3 +53,7 @@ This uses Wikimedia's structured public APIs rather than scraping arbitrary webs
 ## Important note about dates
 
 The On-this-day feed is keyed by month and day. Selecting a different year changes the displayed calendar date, but the feed still returns events historically associated with that month/day; it does not reconstruct what happened only in the selected year.
+
+## Updates
+
+Work on hold, will be resumed soon.
