@@ -57,4 +57,7 @@ The On-this-day feed is keyed by month and day. Selecting a different year chang
 ## Updates
 
 Work on hold, will be resumed soon.
+
 Sorry for delay, work on something else is being carried out. @ Dec 4
+
+This week a new project or an older project's update will be out.. @ Dec 5
