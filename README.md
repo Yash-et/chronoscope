@@ -58,14 +58,4 @@ The On-this-day feed is keyed by month and day. Selecting a different year chang
 
 Work on hold, will be resumed soon.
 
-Sorry for delay, work on something else is being carried out. @ Dec 4
-
-This week a new project or an older project's update will be out.. @ Dec 5
-
-This week this work's new update will be out.. @ Dec 9
-
-No new work till ECS' latest Repos update...@ Dec 11-13
-
-No new work ...@ Dec 15
-
-ECS probably would be finished today @ Dec 16
+[Dec 29 =>New updates on Chronoscope soon, finished with ECS]
