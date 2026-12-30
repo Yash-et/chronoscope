@@ -60,3 +60,5 @@ Work on hold, will be resumed soon.
 [Dec 30 => Expected work soon]
 
 [Dec 29 =>New updates on Chronoscope soon, finished with ECS]
+
+[Dec 31 => New progress soon]
