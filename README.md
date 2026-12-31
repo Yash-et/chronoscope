@@ -63,4 +63,6 @@ Work on hold, will be resumed soon.
 
 [Dec 31 => Happy New Year 2027]
 
+[Jan 1 => New projects or else something new out soon.]
+
 [For now family time]
