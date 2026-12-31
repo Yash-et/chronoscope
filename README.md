@@ -61,4 +61,6 @@ Work on hold, will be resumed soon.
 
 [Dec 29 =>New updates on Chronoscope soon, finished with ECS]
 
-[Dec 31 => New progress soon]
+[Dec 31 => Happy New Year 2027]
+
+[For now family time]
